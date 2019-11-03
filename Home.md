@@ -1,0 +1,15 @@
+# Grocery Store AI
+
+## Basic Info
+View of the inside of a store simulating what happens in a grocery store in a regular basis with 3 main types of agents; cashier, client and cleaner. 
+
+## Main Areas
+* **Door**: Main entrance of the store.
+* **Items**: Around the back of the store to look for the items the client wants.
+* **Cash Register**: In front of the exit when buying the items.
+* **Cleaning Room**: Room only accessable for the cleaner where the mop and bucket is stored.
+
+## Types of Agents
+* **Client**: Enters the grocery store, looks and walks around the store till finding the items he wants, proceeds to the cash register to buy his items and leaves the shop. A client could be a thief who after getting the items would run to leave the shop directly.
+* **Cleaner**: Starts his shift by going to the cleaning room to grab the bucket and mop, goes around the store cleaning, when finished he returns to the cleaning room to leave the bucket and mop and leaves the store as his shift has ended.
+* **Cashier**: Is already located in the cash register to attend clients, when a client comes to pay it should produce a random amount of money for the cash register.
