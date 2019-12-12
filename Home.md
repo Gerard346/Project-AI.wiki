@@ -22,4 +22,8 @@ View of the inside of a store simulating what happens in a grocery store in a re
 
 * **Cashier**: The cashier will go to work when the store is open, start working when its his turn, attend the clients when client is buying and go home when his turn ended.
 
+![Cashier BT](https://github.com/manavld/AIProjectPics/blob/master/Cashier%20BT.jpg)
+
 * **Cleaner**: The cleaner will walk to work when its his turn to work, grab the mob and start working until his time is done, leaves the mob back and goes back home.
+
+![Cleaner BT](https://github.com/manavld/AIProjectPics/blob/master/Cleaner%20BT.jpg)
