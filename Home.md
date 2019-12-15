@@ -13,6 +13,7 @@ View of the inside of a store simulating what happens in a grocery store in a re
 * **Client**: Enters the grocery store, looks and walks around the store till finding the items he wants, proceeds to the cash register to buy his items and leaves the shop. A client could be a thief who after getting the items would run to leave the shop directly.
 * **Cleaner**: Starts his shift by going to the cleaning room to grab the bucket and mop, goes around the store cleaning, when finished he returns to the cleaning room to leave the bucket and mop and leaves the store as his shift has ended.
 * **Cashier**: Is already located in the cash register to attend clients, when a client comes to pay it should produce a random amount of money for the cash register.
+* **Dependent**:
 
 ## Behaviour Trees
 
@@ -27,3 +28,7 @@ View of the inside of a store simulating what happens in a grocery store in a re
 * **Cleaner**: The cleaner will walk to work when its his turn to work, grab the mob and start working until his time is done, leaves the mob back and goes back home.
 
 ![Cleaner BT](https://github.com/manavld/AIProjectPics/blob/master/Cleaner%20BT.jpg)
+
+* **Dependent**: 
+
+![Dependent BT](https://github.com/manavld/AIProjectPics/blob/master/Dependent%20BT.jpg)
