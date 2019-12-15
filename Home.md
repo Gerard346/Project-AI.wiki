@@ -19,7 +19,7 @@ View of the inside of a store simulating what happens in a grocery store in a re
 
 * **Client**: The client will decide to go to the store if open, go to the object he needs and pick it up or waits and asks for help, when picked the client will go to the queue, buy his items, and go home when bought.
 
-![Client BT](https://github.com/manavld/AIProjectPics/blob/master/Client%20BT.jpg)
+![Client BT](https://github.com/manavld/AIProjectPics/blob/master/Client%20BT2.jpg)
 
 * **Cashier**: The cashier will go to work when the store is open, start working when its his turn, attend the clients when client is buying and go home when his turn ended.
 
