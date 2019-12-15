@@ -15,6 +15,23 @@ View of the inside of a store simulating what happens in a grocery store in a re
 * **Cashier**: Is already located in the cash register to attend clients, when a client comes to pay it should produce a random amount of money for the cash register.
 * **Dependent**: Goes to the store when his shift starts, waits and observes clients if they need help, helps the clients when they do, goes home when shift ends.
 
+## Win/Loss Condition
+
+* **Win**: The player will win if he/she successfuly completed 3 days without upseting more than 4 clients by leaving them unattending when they ask for help.
+* **Loss**: The player will lose if before those 3 days he/she upsets more than 4 clients by not helping them when they ask for it.
+
+## Game Content
+
+* **Progression System**: Player will earn coins when the client buys his chosen product.
+* **Accesabillity**: All audio and main UI buttons integrated in the game makes it easy to play for new players without any previous knowledge of the game.
+* **Verbosity**: All math like the clock or how many coins are added from the client are shown as UI in the screen for the player to understand.
+* **Challenge**: The game is balanced for new and experienced players with the win/loss conditions integrated as the player will be affected by his/her decisions during the game and will lose when the player upsets 5 or more clients.
+* **Mesurable**: If the player wins the game, he/she will be able to mesure their perfomance by the amount of total coins collected.
+* **Visuals and Audio**: In-game UI and Audio is integrated in the game for the best player experience, such as the main parameters like the time, the days passed or the total coins, as appearing/dissappearing UI when actions happen like when the client buys a product.
+* **Game Loop**: When the game ends, the player can restart the game and play again without having to exit the application.
+* **Entropy**: The game contains randomized achievements like the amount of coins earned when buying making the game easily replayable as it does not get repetitive, making every game different.
+* **Duration**: An average game in the case the player completed it and wins takes around 10 minutes. 
+
 ## Behaviour Trees
 
 * **Client**: The client will decide to go to the store if open, go to the object he needs and pick it up or waits and asks for help, when picked the client will go to the queue, buy his items, and go home when bought.
