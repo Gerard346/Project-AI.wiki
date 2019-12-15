@@ -1,7 +1,7 @@
 # Grocery Store AI
 
 ## Basic Info
-View of the inside of a store simulating what happens in a grocery store in a regular basis with 3 main types of agents; cashier, client and cleaner. 
+View of the inside of a store simulating what happens in a grocery store in a regular basis with 4 main types of agents; cashier, client, cleaner and dependent. 
 
 ## Main Areas
 * **Door**: Main entrance of the store.
