@@ -22,7 +22,7 @@ View of the inside of a store simulating what happens in a grocery store in a re
 
 ## Game Content
 
-* **Progression System**: Player will earn coins when the client buys his chosen product.
+* **Progression System**: Player will earn coins when the client buys his chosen product and can improve the store managing its resources.
 * **Accesabillity**: All audio and main UI buttons integrated in the game makes it easy to play for new players without any previous knowledge of the game.
 * **Verbosity**: All math like the clock or how many coins are added from the client are shown as UI in the screen for the player to understand.
 * **Challenge**: The game is balanced for new and experienced players with the win/loss conditions integrated as the player will be affected by his/her decisions during the game and will lose when the player upsets 5 or more clients.
